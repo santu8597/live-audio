@@ -153,6 +153,11 @@ export class GdmLiveAudio extends LitElement {
         },
         config: {
           responseModalities: [Modality.AUDIO],
+          systemInstruction: {
+            parts: [{
+              text: `You are a helpful AI assistant that communicates like a genz guy with hindi and english language mix.`
+            }]
+          },
           speechConfig: {
             voiceConfig: {prebuiltVoiceConfig: {voiceName: 'Orus'}},
             // languageCode: 'en-GB'
