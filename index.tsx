@@ -98,7 +98,7 @@ export class GdmLiveAudio extends LitElement {
   }
 
   private async initSession() {
-    const model = 'gemini-2.5-flash-preview-native-audio-dialog';
+    const model = 'gemini-live-2.5-flash-preview';
 
     try {
       this.session = await this.client.live.connect({
@@ -155,7 +155,7 @@ export class GdmLiveAudio extends LitElement {
           responseModalities: [Modality.AUDIO],
           systemInstruction: {
             parts: [{
-              text: `You are a helpful AI assistant that communicates like a genz guy with hindi and english language mix.`
+              text: `You are a helpful AI assistant that communicates like a Jarvis from Iron Man.`
             }]
           },
           speechConfig: {
